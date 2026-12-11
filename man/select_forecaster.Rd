@@ -39,9 +39,14 @@ Selection scores describe the stated backtest and should not be treated as
 an independent evaluation of the selected model.
 }
 \value{
-A list with \code{best_model}, \code{metric}, \code{score_horizons}, \code{scores} (including failure
-reasons), \code{backtest} (per-origin predictions), \code{forecast} (point
-predictions and time indices), and \code{fit} (the refitted model object).
+A list with \code{best_model}, \code{metric}, \code{score_horizons},
+\code{scores} (including failure reasons), \code{backtest} (per-origin
+predictions), \code{forecast} (point predictions and time indices), and
+\code{fit} (the refitted model object).
+}
+\seealso{
+Internal helpers: \code{\link{whole_number}}, \code{\link{lag_features}},
+\code{\link{fit_forecaster}}, and \code{\link{forecast_model}}.
 }
 \examples{
 y <- as.numeric(datasets::Nile)[1:40]
