@@ -5,7 +5,6 @@ Title: Automatic Time Series Model Selection via Rolling Backtesting
 Version: 0.1.0
 Authors@R: c(
     person("Pengyu", "Wang",
-           email = "maintainer@example.org",
            role = c("aut", "cre")),
     person("Qiulei", "Xu",
            role = "ctb")
