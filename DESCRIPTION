@@ -1,14 +1,29 @@
+
 Package: tsRollSelect
 Type: Package
-Title: Select Time Series Forecasts by Rolling Backtesting
+Title: Automatic Time Series Model Selection via Rolling Backtesting
 Version: 0.1.0
-Authors@R: person("Pengyu", "Wang", email = "maintainer@example.org",
-    role = c("aut", "cre"))
-Description: Compares exponential smoothing, autoregressive integrated moving
-    average, random forest, and extreme gradient boosting for regularly spaced
-    univariate time series. Uses expanding training windows and a common forecast
-    horizon to compare prediction errors. Refits the selected model to the full
-    series and returns forecasts, model scores, and individual backtest predictions.
+Authors@R: c(
+    person("Pengyu", "Wang",
+           email = "maintainer@example.org",
+           role = c("aut", "cre")),
+    person("Qiulei", "Xu",
+           role = "ctb")
+    )
+Description: Provides a unified framework for comparing statistical and machine
+    learning forecasting models for univariate time series. Compares exponential
+    smoothing, autoregressive integrated moving average, random forest, and
+    extreme gradient boosting using expanding-window backtesting. Automatically
+    selects the best-performing candidate based on prediction errors, refits the
+    selected model to the full series, and returns point forecasts, model scores,
+    and detailed backtesting results through a single function.
 License: GPL-3
 Encoding: UTF-8
-Imports: forecast, ranger, xgboost, stats, withr
+Imports:
+    forecast,
+    ranger,
+    xgboost,
+    stats,
+    withr
+URL: https://github.com/pengyuwang0828/tsRollSelect
+BugReports: https://github.com/pengyuwang0828/tsRollSelect/issues
